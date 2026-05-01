@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineVerse - Filmes</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #111;
+      color: white;
+      padding-top: 80px;
+    }
+
+     .navbar {
+  height: 70px; /* trava a altura do fundo */
+}
+
+    .logo {
+      height: 150px;   /* aumenta a logo */
+  max-height: 100%; 
+  width: auto;
+    }
+
+    .titulo {
+      color: #b58cff;
+    }
+
+    .card {
+      background-color: #1c1c1c;
+      color: white;
+      border: 1px solid #6f42c1;
+    }
+
+    .card img {
+      height: 220px;
+      object-fit: cover;
+    }
+
+    footer {
+      background-color: #6f42c1;
+      padding: 20px;
+      text-align: center;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand navbar-dark bg-dark fixed-top">
+  <div class="container">
+
+    <!-- LOGO -->
+    <a class="navbar-brand d-flex align-items-center" href="filmes.html">
+      <img src="cine-removebg-preview.png" class="logo">
+    </a>
+
+    <!-- MENU NORMAL SEMPRE -->
+    <div class="navbar-nav ms-auto">
+      <a class="nav-link" href="index.html">Início</a>
+      <a class="nav-link" href="sobre.html">Sobre</a>
+      <a class="nav-link active" href="filmes.html">Filmes</a>
+      <a class="nav-link" href="contato.html">Contato</a>
+    </div>
+
+  </div>
+</nav>
+
+<section class="container my-5">
+  <h1 class="titulo text-center mb-4">filmes em catalogo</h1>
+
+  <div class="row">
+
+    <div class="col-md-4 mb-4">
+      <div class="card">
+        <img src="disney couple.jpg" class="card-img-top" alt="Zootopia 2">
+        <div class="card-body">
+          <h5 class="card-title">Zootopia 2</h5>
+          <p class="card-text">Continuação da aventura de Judy e Nick em Zootopia.</p>
+          <button class="btn btn-primary">Assistir</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card">
+        <img src="invocação do mal 2.jpg" class="card-img-top" alt="Invocação do Mal 2">
+        <div class="card-body">
+          <h5 class="card-title">Invocação do Mal 2</h5>
+          <p class="card-text">Continuação do terror e suspense da primeira parte.</p>
+          <button class="btn btn-primary">Assistir</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card">
+        <img src="esposa de mentirinha.jpg" class="card-img-top" alt="Esposa de Mentirinha">
+        <div class="card-body">
+          <h5 class="card-title">Esposa de Mentirinha</h5>
+          <p class="card-text">O filme mostra homem mentindo, se apaixonando e criando confusões.</p>
+          <button class="btn btn-primary">Assistir</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>CineVerse © 2026</p>
+</footer>
+
+</body>
+</html>
